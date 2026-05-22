@@ -1,0 +1,44 @@
+/* ============================= Base Setup ========================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+:root {
+  font-size: 16px;
+}
+body {
+  font-family: "Exo", sans-serif;
+  font-size: inherit;
+  line-height: 1.5;
+  color: #000;
+  border: 2px solid #000;
+}
+a {
+  text-decoration: none;
+  color: #000;
+  display: inline-block;
+}
+ul {
+  list-style: none;
+}
+section,
+footer {
+  padding: 5rem 0;
+  border-bottom: 4px solid #000;
+}
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 52px;
+}
+button {
+  font-size: inherit;
+  line-height: inherit;
+  border: none;
+  font-family: inherit;
+}
+::selection {
+  background-color: #ffd15b;
+  color: #111;
+}
+
