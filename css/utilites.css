@@ -2,24 +2,126 @@
 .text-white {
   color: #fff;
 }
+.text-gray-300 {
+  color: #d1d5dc;
+}
 .text-gray-500 {
   color: #6b7280;
 }
 .text-gray-600 {
   color: #4a5565;
 }
+.text-gray-700 {
+  color: #364153;
+}
 .text-gray-900 {
   color: #111827;
+}
+.text-green-400 {
+  color: #05df72;
+}
+.text-green-500 {
+  color: #00c951;
+}
+.text-green-600 {
+  color: #00a63e;
 }
 .text-green-700 {
   color: #008236;
 }
+.text-green-800 {
+  color: #016630;
+}
+.text-red-100 {
+  color: #ffe2e2;
+}
+.text-red-500 {
+  color: #fb2c36;
+}
+.text-red-600 {
+  color: #e7000b;
+}
+.text-red-800 {
+  color: #9f0712;
+}
+.text-blue-100 {
+  color: #dbeafe;
+}
+.text-blue-600 {
+  color: #155dfc;
+}
+.text-blue-800 {
+  color: #193cb8;
+}
+.text-blue-900 {
+  color: #1c398e;
+}
+.text-orange-500 {
+  color: #ff6900;
+}
+.text-orange-600 {
+  color: #f54a00;
+}
+.text-orange-800 {
+  color: #9f2d00;
+}
+.text-purple-600 {
+  color: #9810fa;
+}
+.text-purple-800 {
+  color: #6e11b0;
+}
+.text-yellow-600 {
+  color: #d08700;
+}
+.text-yellow-800 {
+  color: #894b00;
+}
+.text-indigo-600 {
+  color: #4f39f6;
+}
+.text-indigo-800 {
+  color: #372aac;
+}
+.text-cyan-600 {
+  color: #0092b8;
+}
+.text-cyan-800 {
+  color: #005f78;
+}
+.text-emerald-600 {
+  color: #009966;
+}
+.text-emerald-800 {
+  color: #006045;
+}
+.text-pink-600 {
+  color: #e60076;
+}
+.text-slate-500 {
+  color: #64748b;
+}
 /* ================== Utilities Background colors================= */
+.bg-white\/20 {
+  background-color: rgba(255, 255, 255, 0.2);
+}
+.bg-white\/40 {
+  background-color: rgba(255, 255, 255, 0.4);
+}
 .bg-gray-50 {
   background-color: #fbf9fa;
 }
+.bg-gray-200 {
+  background-color: #ebe6e7;
+}
+.bg-red-100 {
+  background-color: #ffe2e2;
+}
 .bg-red-500 {
   background-color: #fb2c36;
+}
+.bg-red-550 {
+  background-color: #ef4444;
 }
 .bg-white {
   background-color: #fff;
@@ -27,10 +129,69 @@
 .bg-green-50 {
   background-color: #f0fdf4;
 }
+.bg-green-100 {
+  background-color: #dcfce7;
+}
 .bg-green-500 {
   background-color: #00c951;
 }
+.bg-blue-50 {
+  background-color: #eff6ff;
+}
+.bg-blue-100 {
+  background-color: #dbeafe;
+}
+.bg-blue-800 {
+  background-color: #193cb8;
+}
+.bg-orange-100 {
+  background-color: #ffedd4;
+}
+.bg-orange-500 {
+  background-color: #ff6900;
+}
+.bg-purple-100 {
+  background-color: #f3e8ff;
+}
+.bg-yellow-100 {
+  background-color: #fef9c2;
+}
+.bg-indigo-100 {
+  background-color: #e0e7ff;
+}
+.bg-indigo-800 {
+  background-color: #372aac;
+}
+.bg-cyan-100 {
+  background-color: #cefafe;
+}
+.bg-emerald-100 {
+  background-color: #d0fae5;
+}
+.bg-emerald-500 {
+  background-color: #10b981;
+}
+.bg-off-white-semi {
+  background-color: #f9fafb80;
+}
+.bg-pink-100 {
+  background-color: #fce7f3;
+}
+.bg-pink-500 {
+  background-color: #f6339a;
+}
+.bg-rose-700 {
+  background-color: #c70036;
+}
 /* ================== Utilities text sizes & line height ================= */
+.text-base {
+  font-size: 1rem;
+  line-height: 1.5rem;
+}
+.text-xxs {
+  font-size: 0.65rem;
+  line-height: 1rem;
+}
 .text-xs {
   font-size: 0.75rem;
   line-height: 1rem;
@@ -70,17 +231,41 @@
 .border {
   border: 1px solid;
 }
+.border-t {
+  border-top: 1px solid;
+}
+.border-b {
+  border-bottom: 1px solid;
+}
+.border-l-4 {
+  border-left: 4px solid;
+}
 .brutal-border-sm {
   border: 2px solid #000;
 }
 .brutal-border {
   border: 4px solid #000;
 }
+.border-gray-100 {
+  border-color: #f6f3f4;
+}
 .border-gray-200 {
   border-color: #ebe6e7;
 }
 .border-green-100 {
   border-color: #dcfce7;
+}
+.border-green-500 {
+  border-color: #00c951;
+}
+.border-blue-100 {
+  border-color: #dbeafe;
+}
+.border-blue-500 {
+  border-color: #2b7fff;
+}
+.border-cloud-gray {
+  border-color: #e5e7ebcc;
 }
 /* ======================== Utilities Text align ======================= */
 .text-center {
@@ -122,15 +307,30 @@
 .rounded-2xl {
   border-radius: 1rem;
 }
-.rounded-lg {
-  border-radius: 0.5rem;
-}
 .rounded-xl {
   border-radius: 0.75rem;
 }
+.rounded-lg {
+  border-radius: 0.5rem;
+}
+.rounded-md {
+  border-radius: 0.375rem;
+}
+.rounded-sm {
+  border-radius: 0.25rem;
+}
 /* ========================= Utilities padding =========================== */
+.p-3 {
+  padding: 0.75rem;
+}
 .p-4 {
   padding: 1rem;
+}
+.p-6 {
+  padding: 1.5rem;
+}
+.p-7 {
+  padding: 1.75rem;
 }
 .p-8 {
   padding: 2rem;
@@ -138,12 +338,22 @@
 .p-10 {
   padding: 2.5rem;
 }
+.pt-4 {
+  padding-top: 1rem;
+}
+.pt-6 {
+  padding-top: 1.5rem;
+}
 .pl-6 {
   padding-left: 1.5rem;
 }
 .px-2 {
   padding-left: 0.5rem;
   padding-right: 0.5rem;
+}
+.px-2-5 {
+  padding-left: 0.625rem;
+  padding-right: 0.625rem;
 }
 .px-3 {
   padding-left: 0.75rem;
@@ -164,6 +374,10 @@
 .py-1 {
   padding-top: 0.25rem;
   padding-bottom: 0.25rem;
+}
+.py-0-5 {
+  padding-top: 0.125rem;
+  padding-bottom: 0.125rem;
 }
 .py-1-5 {
   padding-top: 0.375rem;
@@ -194,8 +408,17 @@
 .mr-2 {
   margin-right: 0.5rem;
 }
+.mt-0-5 {
+  margin-top: 0.125rem;
+}
 .mt-1 {
   margin-top: 0.25rem;
+}
+.mt-2 {
+  margin-top: 0.5rem;
+}
+.mt-4 {
+  margin-top: 1rem;
 }
 .mt-6 {
   margin-top: 1.5rem;
@@ -205,6 +428,9 @@
 }
 .mt-12 {
   margin-top: 3rem;
+}
+.mb-1 {
+  margin-bottom: 0.25rem;
 }
 .mb-2 {
   margin-bottom: 0.5rem;
@@ -223,6 +449,9 @@
 }
 .mb-16 {
   margin-bottom: 4rem;
+}
+.ml-1 {
+  margin-left: 0.25rem;
 }
 .ml-4 {
   margin-left: 1rem;
@@ -302,6 +531,11 @@
     0 1px 3px 0 rgba(0, 0, 0, 0.1),
     0 1px 2px -1px rgba(0, 0, 0, 0.1);
 }
+.shadow-lg {
+  box-shadow:
+    0 10px 15px -3px rgba(0, 0, 0, 0.1),
+    0 4px 6px -4px rgba(0, 0, 0, 0.1);
+}
 /* ========================= Utilities Width & height ======================= */
 .w-full {
   width: 100%;
@@ -312,17 +546,35 @@
 .h-full {
   height: 100%;
 }
-.w-12 {
-  width: 3rem;
+.w-2-5 {
+  width: 0.625rem;
 }
-.h-12 {
-  height: 3rem;
+.w-6 {
+  width: 1.5rem;
 }
 .w-8 {
   width: 2rem;
 }
+.w-10 {
+  width: 2.5rem;
+}
+.w-12 {
+  width: 3rem;
+}
+.h-2 {
+  height: 0.5rem;
+}
+.h-4 {
+  height: 1rem;
+}
 .h-8 {
   height: 2rem;
+}
+.h-10 {
+  height: 2.5rem;
+}
+.h-12 {
+  height: 3rem;
 }
 /* ========================= Utilities Flex Box ======================== */
 .flex {
@@ -334,7 +586,6 @@
 .justify-between {
   justify-content: space-between;
 }
-
 .items-center {
   align-items: center;
 }
@@ -349,6 +600,16 @@
 }
 .shrink-0 {
   flex-shrink: 0;
+}
+/* ========================= Utilities Gird system ======================== */
+.grid {
+  display: grid;
+}
+.grid-cols-1 {
+  grid-template-columns: 1fr;
+}
+.grid-cols-2 {
+  grid-template-columns: repeat(2,1fr);
 }
 /* =========================== Common Classes ======================== */
 .container {

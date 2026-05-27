@@ -3,6 +3,11 @@
   margin: 0;
   padding: 0;
   box-sizing: border-box;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+*::-webkit-scrollbar {
+  display: none;
 }
 html {
   direction: rtl;
@@ -24,6 +29,8 @@ ul {
 }
 button {
   font-family: inherit;
+  background-color: transparent;
+  border: none;
 }
 main {
   padding: 1rem 1rem 2rem;
@@ -77,13 +84,173 @@ main {
   height: 0.5rem;
   animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
 }
-
-
-
-
-
-
-
+/* ------------------------------hero section---------------------------------- */
+.hover-text-blue-700:hover {
+  color: #1447e6;
+}
+.hover-text-gray-900:hover {
+  color: #111827;
+}
+.table-wrapper {
+  overflow-x: auto;
+  scrollbar-width: thin;
+  scrollbar-color: #d1d5db #f3f4f6;
+}
+.min-w-0 {
+  min-width: 0;
+}
+.table-wrapper::-webkit-scrollbar {
+  height: 8px;
+  width: 8px;
+}
+.table-wrapper::-webkit-scrollbar-track {
+  background: #f3f4f6;
+}
+.table-wrapper::-webkit-scrollbar-thumb {
+  background-color: #d1d5db;
+  border-radius: 10px;
+  border: 2px solid #f3f4f6;
+}
+.table-wrapper::-webkit-scrollbar-thumb:hover {
+  background-color: #9ca3af;
+}
+#transactions-card table {
+  min-width: 600px;
+  border-collapse: collapse;
+}
+#transactions-card td {
+  border-bottom: 1px solid #f3f4f6;
+  padding: 0.5rem 0.25rem;
+}
+.soft-sky-gradient {
+  background: linear-gradient(to right, #eff6ff, #eef2ff);
+}
+.sky-indigo-gradient {
+  background: linear-gradient(to right, #3b82f6, #6366f1);
+}
+.budget-item:hover {
+  transform: translateY(-1px);
+  background-color: #f3f4f6cc;
+  border-color: #d1d5dbe6;
+  box-shadow:
+    0 4px 6px -1px rgba(0, 0, 0, 0.102),
+    0 2px 4px -1px rgba(0, 0, 0, 0.059);
+}
+.chart-legend-badge {
+  border-radius: 2px;
+  width: 12px;
+  height: 12px;
+}
+.chart-container {
+  grid-template-columns: repeat(4, 1fr);
+  height: 204px;
+  align-items: end;
+  justify-items: center;
+}
+.chart-bar-income {
+  background-color: #10b981;
+  margin-left: 2px;
+}
+.chart-bar-income:hover,
+.chart-bar-expense:hover {
+  opacity: 0.8;
+}
+.chart-bar-income,
+.chart-bar-expense {
+  border-radius: 3px 3px 0 0;
+  width: 16px;
+}
+.chart-bar-expense {
+  align-self: self-end;
+}
+.flip-card {
+  perspective: 1000px;
+}
+.flip-card-inner {
+  transition: transform 0.7s cubic-bezier(0.2, 0.9, 0.3, 1);
+  transform-style: preserve-3d;
+}
+.flip-card-front {
+  transform: translateZ(0px);
+  backface-visibility: hidden;
+}
+.flip-card:hover .flip-card-inner {
+  transform: rotateY(180deg);
+}
+.flip-card-front .primary-badge {
+  backdrop-filter: blur(4px);
+  top: 10px;
+  left: 12px;
+  background: rgba(255, 255, 255, 0.14);
+  padding: 6px 10px;
+}
+.font-mono {
+  font-family: monospace;
+}
+.flip-card-back {
+  inset: 0;
+  transform: rotateY(180deg);
+  background: linear-gradient(
+    120deg,
+    rgb(5, 16, 38),
+    rgb(11, 18, 32) 45%,
+    rgb(15, 23, 36)
+  );
+  backface-visibility: hidden;
+  overflow: hidden;
+}
+.flip-card-back .mag-stripe {
+  height: 40px;
+  margin-top: 6px;
+  box-shadow: inset 0px 6px 14px rgba(255, 255, 255, 0.02);
+  background: linear-gradient(
+    90deg,
+    rgb(0, 0, 0),
+    rgb(17, 17, 17) 40%,
+    rgb(43, 43, 43)
+  );
+  border-radius: 3px;
+}
+.microprint {
+  font-size: 10px;
+  color: rgba(255, 255, 255, 0.48);
+}
+.flip-card-back .signature {
+  color: rgb(17, 24, 39);
+  height: 18px;
+  margin-top: 10px;
+  background: linear-gradient(90deg, rgb(248, 250, 252), rgb(238, 242, 246));
+  border-radius: 4px;
+  padding: 6px 8px;
+}
+.flip-card-back .signature .scribble {
+  background-image: linear-gradient(
+    90deg,
+    rgba(0, 0, 0, 0.06),
+    rgba(0, 0, 0, 0.18),
+    rgba(0, 0, 0, 0.06)
+  );
+  width: 86%;
+  height: 12px;
+  transform: skew(-10deg);
+  border-radius: 2px;
+}
+.flip-card-back .signature .last4 {
+    color: rgba(0, 0, 0, 0.85);
+    font-family: monospace;
+    font-size: 0.9rem;
+    margin-left: 8px;
+}
+.flip-card-back .cvv-row {
+    margin-top: 12px;
+    justify-content: flex-end;
+}
+.flip-card-back .cvv-row .cvv-box {
+    color: rgb(17, 24, 39);
+    min-width: 48px;
+    border-radius: 6px;
+    padding: 8px 12px;
+}
 
 @media screen and (min-width: 640px) {
   .sm-flex {
@@ -103,23 +270,75 @@ main {
   }
 }
 @media screen and (min-width: 768px) {
+  main {
+    padding: 2rem;
+    margin-right: 4rem;
+  }
+  .finance-analysis {
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-areas:
+      "card1 card2"
+      "card3 card3"
+      "card3 card3"
+      "card4 card5"
+      "card6 card7";
+  }
+  #notifications-card {
+    grid-area: card1;
+  }
+  #income-vs-expenses-card {
+    grid-area: card2;
+  }
+  #transactions-card {
+    grid-area: card3;
+  }
+  #bills-card {
+    grid-area: card4;
+  }
+  #account-summary-card {
+    grid-area: card5;
+  }
+  #budget-overview-card {
+    grid-area: card6;
+  }
+  #payment-methods-card {
+    grid-area: card7;
+    align-self: self-start;
+  }
+  .md-flex-col {
+    flex-direction: column;
+  }
+  .md-self-start {
+    align-self: self-start;
+  }
+  .md-self-end {
+    align-self: self-end;
+  }
   .md-h-14 {
     height: 3.5rem;
   }
   .md-w-14 {
     width: 3.5rem;
   }
+  .md-text-sm {
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+  }
+  .md-text-lg {
+    font-size: 1.125rem;
+    line-height: 1.5rem;
+  }
   .md-text-xl {
     font-size: 1.25rem;
     line-height: 1.75rem;
   }
+  .md-text-2xl {
+    font-size: 1.5rem;
+    line-height: 2rem;
+  }
   .md-text-4xl {
     font-size: 2.25rem;
     line-height: 2.5rem;
-  }
-  .md-text-sm {
-    font-size: 0.875rem;
-    line-height: 1.25rem;
   }
   .md-gap-2 {
     gap: 0.5rem;
@@ -146,12 +365,23 @@ main {
   .md-w-4 {
     width: 1rem;
   }
+  .md-mb-10 {
+    margin-bottom: 2.5rem;
+  }
   .md-p-6 {
     padding: 1.5rem;
   }
   .md-py-1-5 {
     padding-top: 0.375rem;
     padding-bottom: 0.375rem;
+  }
+  .md-py-4 {
+    padding-top: 1rem !important;
+    padding-bottom: 1rem !important;
+  }
+  .md-px-2 {
+    padding-left: 0.5rem !important;
+    padding-right: 0.5rem !important;
   }
   .md-px-3 {
     padding-left: 0.75rem;
@@ -164,8 +394,82 @@ main {
   .md-block {
     display: block;
   }
+  .md-grid-cols-3 {
+    grid-template-columns: repeat(3, 1fr);
+  }
 }
 @media screen and (min-width: 1024px) {
+  #payment-methods-card {
+    align-self: auto;
+  }
+  .lg-flex-row {
+    flex-direction: row;
+  }
+  .lg-self-auto {
+    align-self: auto;
+  }
+  .lg-text-4xl {
+    font-size: 2.25rem;
+    line-height: 2.5rem;
+  }
 }
 @media screen and (min-width: 1280px) {
+  main {
+    margin-right: 16rem;
+  }
+  .finance-analysis {
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-areas:
+      "card1 card2 card2"
+      "card1 card2 card2"
+      "card3 card2 card2"
+      "card3 card2 card2"
+      "card4 card5 card6"
+      "card4 card7 card6"
+      "card4 . .";
+  }
+  #notifications-card {
+    grid-area: card1;
+  }
+  #transactions-card {
+    grid-area: card2;
+  }
+  #bills-card {
+    grid-area: card3;
+  }
+  #budget-overview-card {
+    grid-area: card4;
+  }
+  #income-vs-expenses-card {
+    grid-area: card5;
+  }
+  #account-summary-card {
+    grid-area: card7;
+  }
+  #payment-methods-card {
+    grid-area: card6;
+  }
+  .xl-flex-col {
+    flex-direction: column;
+  }
+  .xl-self-start {
+    align-self: self-start;
+  }
+  .xl-self-end {
+    align-self: self-end;
+  }
+}
+@media screen and (min-width: 1536px) {
+  #account-summary-card {
+    grid-row: 6 / 8;
+  }
+  #payment-methods-card {
+    grid-row: 5 / 8;
+  }
+  .xxl-flex-row {
+    flex-direction: row;
+  }
+  .xxl-self-auto {
+    align-self: auto;
+  }
 }
